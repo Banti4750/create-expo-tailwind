@@ -1,12 +1,22 @@
 {
   "name": "create-expo-tailwind",
   "version": "1.0.0",
-  "description": "",
+  "description": "Setup Tailwind CSS in Expo apps with a single command",
   "main": "index.js",
+  "bin": {
+    "create-expo-tailwind": "./index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": [
+    "expo",
+    "tailwind",
+    "nativewind",
+    "react-native",
+    "cli",
+    "setup"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs"
